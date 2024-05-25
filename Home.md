@@ -6,46 +6,108 @@ Here you can find all the updates we made throughout the development of the deve
 
 ## Week 1
 
-### 2024-05-17
+### 2024-05-06
 
 **Daniil:**  
-We kicked off the project today! 🎉 Set up our GitHub repo and organized our first meeting to discuss the project scope and initial tasks. Decided to split into two teams: one for the task-list feature and another for the journal feature. Feeling pumped and ready to go!
+Officially kicked off the project today! 🎉 Set up our GitHub repo and organized our first meeting to discuss the project scope and initial tasks. Decided to split into two teams: one for the task-list feature and another for the journal feature. Feeling pumped and ready to go!
 
-### 2024-05-18
+### 2024-05-07
 
 **Matthew:**  
-Started setting up automations for the repo. Got the CI/CD pipeline going and configured E2E testing with Cypress. Automations are looking smooth. Also, introduced an auto-labeller for our issues to keep everything organized. 🚀
+Configured initial project setup. Installed necessary dependencies and set up the basic structure. It's all about laying a solid foundation.
+
+### 2024-05-08
 
 **Andrew:**  
-Initiated Codacy for static code analysis. It's catching all the little things we might miss. Also, set up a Kanban board in GitHub Projects to keep track of our tasks. Productivity is key!
+Set up CI/CD pipeline. Configured ESLint and Codacy for linting and code quality analysis. Also, protected the main and dev branches. PRs now require reviews. 🚀
+
+### 2024-05-09
+
+**Wilson:**  
+Started working on project documentation using JSDoc. Generated initial documentation for our codebase. Keeping things clear from the start!
+
+## Week 2
+
+### 2024-05-10
+
+**Daniil:**  
+Created our first Architecture Decision Record (ADR). Decided on using Electron for our app and outlined our initial tech stack.
+
+### 2024-05-11
+
+**Matthew:**  
+Set up a Kanban board in GitHub Projects. All active and planned tasks can now be tracked easily. Productivity is key!
+
+### 2024-05-12
+
+**Andrew:**  
+Implemented Standuply integration with Slack for daily standups. Now we can keep track of everyone's progress and blockers. Communication is essential.
+
+### 2024-05-13
+
+**Wilson:**  
+Worked on automating the tagging of issues and PRs. This will help us filter updates easily based on frontend, backend, and other categories. 🚀
+
+### 2024-05-14
+
+**Daniil:**  
+Finished initial setup for Electron unit tests. Tests will now run automatically on push and PR. Keeping our code in check!
+
+### 2024-05-15
+
+**Matthew:**  
+Added the auto-labeller for our issues. This will help keep everything organized and save us some time. Efficiency is the name of the game.
+
+### 2024-05-16
+
+**Andrew:**  
+Configured Puppeteer for E2E testing. Ensuring everything works smoothly from a user perspective.
+
+## Week 3
 
 ### 2024-05-19
 
 **Wilson:**  
-Made our first Architecture Decision Record (ADR) today. Decided on the tech stack and the initial structure for our app. It feels good to have a clear direction. Also, started working on the skeleton HTML and CSS for the monthly view. Almost done with it!
+Completed the skeleton HTML + CSS for the monthly view. 🎨 It’s looking pretty neat. Also, added placeholders for days and weeks.
 
 ### 2024-05-20
 
 **Daniil:**  
-Completed the skeleton HTML + CSS for the monthly view. 🎨 It’s looking pretty neat. Moved on to creating the pop-up modal for task creation and editing. We’re making good progress!
+Started working on the pop-up modal for task creation and editing. Added input fields for title, date, time, color options, importance, description, and notes. 🚀
 
 **Matthew:**  
-Implemented the taskbar for both the journal and task-list layouts. The task-list now shows upcoming tasks for the week, and the journal displays high-importance completed tasks from the past month. Added functionality to add tasks with a title input and a plus sign. Check it out! 🔧
+Implemented the taskbar for both the journal and task-list layouts. Task-list shows upcoming tasks for the week, and journal shows high-importance completed tasks from the past month. Added functionality to add tasks with a title input and a plus sign. Check it out!
 
 ### 2024-05-21
 
 **Andrew:**  
-Finished the JSON parser for task data management. It reads from `taskdata.json` and updates it on every edit and save action. If the file doesn’t exist, it creates one with some initial values. This should keep our data handling seamless. 🗂️
+Finished the JSON parser for task data management. It reads from `taskdata.json` and updates it on every edit and save action. If the file doesn’t exist, it creates one with some initial values. 🗂️
 
 **Wilson:**  
 Had another team meeting to review progress and discuss next steps. Everyone's pretty happy with how things are moving along. Shared some memes to keep the spirits high! Here’s a classic one:
 
-![Motivational Meme](https://i.imgflip.com/4/30b1gx.jpg)  
+![Motivational Meme](https://i.imgflip.com/4/30b1gx.jpg)
 
 ### 2024-05-22
 
 **Daniil:**  
-Completed the pop-up modal for creating and editing tasks. It’s fully functional and looks great. Added input fields for title, date, time, color options, importance, description, and notes. We’re ready for the next feature!
+Completed the pop-up modal for creating and editing tasks. It’s fully functional and looks great. We’re ready for the next feature!
 
 **Matthew:**  
 Started working on the integration tests for our new features. Ensuring everything works together as expected. It’s been a productive week, and I’m excited about the progress we’ve made. 💪
+
+### 2024-05-23
+
+**Andrew:**  
+Tested the JSON parser and taskbar functionalities. Everything seems to be working fine. Made a few tweaks based on team feedback. 🛠️
+
+**Wilson:**  
+Updated the project documentation with the latest changes and features. Documentation is autogenerated using JSDoc, making it easy to keep everything up-to-date.
+
+### 2024-05-24
+
+**Daniil:**  
+Reviewed and merged several PRs into the dev branch. The CI/CD pipeline and code reviews are really helping maintain code quality. 🚀
+
+**Matthew:**  
+Finalized E2E testing with Puppeteer. Ensured all functionality is working as expected. Ready to push the latest changes to the main branch.
