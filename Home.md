@@ -1,1 +1,3 @@
-Welcome to the cse110-sp24-group16 wiki!
+## Welcome to our team DEVLOG. 
+Here you can find all the updates we made throughout the development of developer journal app, meetings we had, ADRs we made, motivational posts, and some reflections on work done.
+
