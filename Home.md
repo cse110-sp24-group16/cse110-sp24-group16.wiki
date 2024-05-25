@@ -111,3 +111,34 @@ Reviewed and merged several PRs into the dev branch. The CI/CD pipeline and code
 
 **Matthew:**  
 Finalized E2E testing with Puppeteer. Ensured all functionality is working as expected. Ready to push the latest changes to the main branch.
+
+## Week 4
+
+### 2024-05-25
+
+**Jordan Huynh:**  
+Nothing to report. All is going according to plan so far.
+
+**Wilson Sugiarto:**  
+What did you do yesterday?  
+I created a column and hard-coded text to visualize what it would look like for the weekly planner.  
+What do you plan on doing today?  
+Make changes if necessary to the weekly planner and do code reviews.  
+Any obstacles?  
+None.
+
+**Jungwoo Im:**  
+What did you do yesterday?  
+Developed HTML/CSS layout for the monthly view.  
+What do you plan on doing today?  
+Work on the taskbar.  
+Any obstacles?  
+None.
+
+**Hisham Baobaid:**  
+What did you do yesterday?  
+Worked on the edit function of the tasks on the weekly view. The pop-up is visible with most features when the user clicks the “edit” button. Adjusted some CSS elements to fit the design of the pop-up with everything else.  
+What do you plan on doing today?  
+Plan on finishing up the edit feature so the user has options in terms of what colors to pick for whichever tasks. Also plan on creating an add button for the task and make the same popup for the edit popup appear.  
+Any obstacles?  
+Unsure which colors to pick for the edit features. Recommendations would be helpful.
