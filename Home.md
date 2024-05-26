@@ -143,5 +143,5 @@ Plan on finishing up the edit feature so the user has options in terms of what c
 Any obstacles?  
 Unsure which colors to pick for the edit features. Recommendations would be helpful.
 
-**Sam Lau:**
+**Sam Lau:**  
 Finished adding functionality to the monthly view calendar, now you can see all the months (ever) and their correct days using the navigation buttons.
