@@ -142,3 +142,6 @@ What do you plan on doing today?
 Plan on finishing up the edit feature so the user has options in terms of what colors to pick for whichever tasks. Also plan on creating an add button for the task and make the same popup for the edit popup appear.  
 Any obstacles?  
 Unsure which colors to pick for the edit features. Recommendations would be helpful.
+
+**Sam Lau:**
+Finished adding functionality to the monthly view calendar, now you can see all the months (ever) and their correct days using the navigation buttons.
