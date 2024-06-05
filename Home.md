@@ -266,3 +266,40 @@ Completed the implementation of the calendar view updates, allowing users to bet
 
 **Jason:**  
 Developed additional E2E tests for the task creation and editing workflows, ensuring smooth user interactions throughout the app.
+
+### 2024-05-31
+
+**Wilson:**  
+Yesterday, I coded the add feature onto the weekly view. Today, I might add the delete feature on the task list side. The add feature doesn't sync both calendar and task list, which might be a parser/JSON problem.
+
+**Neelkanth:**  
+Yesterday, I updated the task menu bar. Today, I plan to continue working on the integration. No obstacles to report.
+
+**Sam:**  
+Yesterday, I fixed some bugs with the weekly view. Today, I might work on a new feature or integrate the parser to work with the calendars. No obstacles so far.
+
+**Hisham:**  
+Yesterday, I reviewed others' work. Today, I would like to start on a new feature, maybe work on color coding the importance of a task. No obstacles right now.
+
+**Jordan:**  
+Yesterday, I started on the UI design for creating and viewing tasks and journal entries. Today, I'll continue with the same tasks. No obstacles to report.
+
+**Andrew:**  
+Yesterday, I finished the basic JSON parsing functionality for the monthly view. Today, I plan to combine it with the weekly view to merge the JSON-parser branch. No obstacles to report.
+
+**Daniil:**  
+Updated unit tests to reflect recent changes in task management functionalities.
+
+**Matthew:**  
+Enhanced E2E tests to cover the new features added to the task list and calendar views.
+
+**Jason:**  
+Worked on improving the UI for the calendar view, ensuring a more user-friendly experience. Updated the corresponding unit tests.
+
+**Michelle:**  
+Focused on refining the search functionality within the journal, making it more efficient and user-friendly. Updated E2E tests accordingly.
+
+**Jungwoo:**  
+Continued efforts on taskbar functionality, ensuring seamless integration with the rest of the app. Updated unit tests to include new taskbar features.
+
+## Week 5
