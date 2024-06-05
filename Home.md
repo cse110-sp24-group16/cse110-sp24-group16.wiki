@@ -8,6 +8,8 @@ Here you can find all the updates we made throughout the development of the deve
 
 ### 2024-05-06
 
+We had a kickoff meeting to discuss the project scope and initial tasks. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/041424-kickoff.html).
+
 **Daniil:**  
 Officially kicked off the project today! 🎉 Set up our GitHub repo and organized our first meeting to discuss the project scope and initial tasks. Decided to split into two teams: one for the task-list feature and another for the journal feature. Feeling pumped and ready to go!
 
@@ -40,6 +42,8 @@ Set up a Kanban board in GitHub Projects. All active and planned tasks can now b
 
 ### 2024-05-12
 
+We had a meeting to discuss CI/CD setup and related tasks. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/051224-CICD.html).
+
 **Andrew:**  
 Implemented Standuply integration with Slack for daily standups. Now we can keep track of everyone's progress and blockers. Communication is essential.
 
@@ -66,6 +70,8 @@ Configured Puppeteer for E2E testing. Ensuring everything works smoothly from a 
 ## Week 3
 
 ### 2024-05-19
+
+We had a meeting to discuss task division and responsibilities. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/051924-task_division.html).
 
 **Wilson:**  
 Completed the skeleton HTML + CSS for the monthly view. 🎨 It’s looking pretty neat. Also, added placeholders for days and weeks.
@@ -106,6 +112,8 @@ Updated the project documentation with the latest changes and features. Document
 
 ### 2024-05-24
 
+We had a brainstorming session to come up with new ideas and features. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/050524-brainstorm.html).
+
 **Daniil:**  
 Reviewed and merged several PRs into the dev branch. The CI/CD pipeline and code reviews are really helping maintain code quality. 🚀
 
@@ -115,6 +123,8 @@ Finalized E2E testing with Puppeteer. Ensured all functionality is working as ex
 ## Week 4
 
 ### 2024-05-25
+
+We held a retrospective meeting to reflect on our progress and identify areas for improvement. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/042824-retrospective.html).
 
 **Jordan Huynh:**  
 Nothing to report. All is going according to plan so far.
@@ -184,6 +194,8 @@ No updates from yesterday. Today, I'll be continuing my work with no specific ob
 No updates provided.
 
 ### 2024-05-28
+
+We had a sprint 1 review meeting to discuss our progress and plan for the next sprint. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/042824-sprint-1-review.html).
 
 **Sam:**  
 Nothing to report today, just continuing with existing tasks.
@@ -269,6 +281,8 @@ Developed additional E2E tests for the task creation and editing workflows, ensu
 
 ### 2024-05-31
 
+We had a meeting to discuss task redistribution and address any blockers. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/052424-task-redistribution.html).
+
 **Wilson:**  
 Yesterday, I coded the add feature onto the weekly view. Today, I might add the delete feature on the task list side. The add feature doesn't sync both calendar and task list, which might be a parser/JSON problem.
 
@@ -325,3 +339,7 @@ Yesterday, I finished the task search and sort functions. Today, I'll work on th
 
 **Wilson:**  
 Continuing with the same tasks as yesterday, focusing on adding and refactoring features for the weekly view.
+
+### 2024-06-02
+
+We had a meeting to review our progress and discuss next steps. [Meeting notes](https://cse110-sp24-group16.github.io/cse110-sp24-group16/admin/meetings/060224-meeting_notes.html).
