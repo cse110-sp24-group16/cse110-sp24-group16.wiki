@@ -145,3 +145,75 @@ Unsure which colors to pick for the edit features. Recommendations would be help
 
 **Sam Lau:**  
 Finished adding functionality to the monthly view calendar, now you can see all the months (ever) and their correct days using the navigation buttons.
+
+### 2024-05-26
+
+**Jordan:**  
+Nothing major to report today. Just tying up some loose ends and preparing for the next big push. Steady progress is the goal.
+
+**Wilson:**  
+Made significant headway on visualizing the weekly planner. The layout is coming together nicely, and it's starting to look polished. Looking forward to sharing it with the team.
+
+**Jungwoo:**  
+Focused on developing the HTML/CSS layout for the monthly view. The structure is shaping up well, and it’s exciting to see the interface take form. 
+
+**Hisham:**  
+Worked on implementing the edit function for tasks in the weekly view. It's essential to get this right, so I’m making sure all edge cases are handled. Task management is crucial, and we want to make it as seamless as possible.
+
+### 2024-05-27
+
+**Jungwoo:**  
+I'm too busy right now to provide a detailed update. Just focusing on getting through my tasks.
+
+**Jordan:**  
+Same as yesterday, continuing to tie up loose ends and make steady progress.
+
+**Wilson:**  
+Nothing new to report today, just maintaining progress on current tasks.
+
+**Michelle:**  
+Yesterday, I implemented the button to switch between planner and journal modes. I also created and positioned the eye icon in the top right. Today, I'll be working on finishing other issues. Currently, the button in the journal doesn't show the eye icon or place it correctly in the top right, and I'm trying to resolve this.
+
+**Andrew:**  
+Yesterday, I worked on the JSON parser for the monthly view and reviewed the weekly view. Today, I'll continue with the monthly view implementation. The main obstacle is that the HTML isn't well-suited for script editing, so it needs to be reorganized as we go.
+
+**Hisham:**  
+No updates from yesterday. Today, I'll be continuing my work with no specific obstacles to report.
+
+**Daniil, Matthew, Sam, Jason, and Neelkanth:**  
+No updates provided.
+
+### 2024-05-28
+
+**Sam:**  
+Nothing to report today, just continuing with existing tasks.
+
+**Jordan:**  
+No new updates today, maintaining focus on current tasks.
+
+**Hisham:**  
+I'm too busy right now to provide a detailed update. Prioritizing key tasks to keep things moving.
+
+**Wilson:**  
+Yesterday, I didn't make much progress. Today, I plan to possibly add the add feature in the weekly planner. No obstacles to report.
+
+**Andrew:**  
+Continuing with the same tasks as yesterday, working on the monthly view implementation and addressing HTML reorganization.
+
+**Jungwoo:**  
+No new updates today, continuing to focus on current tasks.
+
+**Daniil:**  
+Completed the integration of the task notification feature, which will alert users of upcoming tasks based on priority levels.
+
+**Matthew:**  
+Finalized the styling for the journal entry section, ensuring it matches the overall design aesthetics of the app.
+
+**Jason:**  
+Implemented the save functionality for user preferences, allowing customization of app themes and notification settings.
+
+**Neelkanth:**  
+Worked on improving the performance of the JSON parser, optimizing it for faster data retrieval and updates.
+
+**Michelle:**  
+Completed the integration of the search functionality within the journal, allowing users to quickly find specific entries or tasks.
