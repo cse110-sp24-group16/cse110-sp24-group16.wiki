@@ -303,3 +303,25 @@ Focused on refining the search functionality within the journal, making it more 
 Continued efforts on taskbar functionality, ensuring seamless integration with the rest of the app. Updated unit tests to include new taskbar features.
 
 ## Week 5
+
+### 2024-06-01
+
+**Sam:**  
+Nothing to report today.
+
+**Wilson:**  
+Yesterday, I prepared the add button functionality for the weekly view. Today, I might add the delete feature or refactor some code to work with the parser. No obstacles to report.
+
+**Jordan:**  
+Continuing with the same tasks as yesterday, focusing on the UI design for creating and viewing tasks and journal entries.
+
+### 2024-06-02
+
+**Jordan:**  
+Continuing with the same tasks as yesterday, focusing on the UI design for creating and viewing tasks and journal entries.
+
+**Jungwoo:**  
+Yesterday, I finished the task search and sort functions. Today, I'll work on the journal feature. No obstacles to report.
+
+**Wilson:**  
+Continuing with the same tasks as yesterday, focusing on adding and refactoring features for the weekly view.
