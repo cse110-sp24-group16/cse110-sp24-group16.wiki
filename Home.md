@@ -217,3 +217,52 @@ Worked on improving the performance of the JSON parser, optimizing it for faster
 
 **Michelle:**  
 Completed the integration of the search functionality within the journal, allowing users to quickly find specific entries or tasks.
+
+### 2024-05-29
+
+**Wilson:**  
+I'm on vacation.
+
+**Jungwoo:**  
+Yesterday, I didn't make any progress. Today, I plan to work on taskbar functionality. No obstacles to report.
+
+**Jordan:**  
+Nothing to report today, just maintaining focus on existing tasks.
+
+**Daniil:**  
+It was a quiet day as it fell on the weekend, so progress was minimal. Many team members took a well-deserved break to recharge for the upcoming week. We’ll pick up the pace again starting tomorrow to continue our momentum.
+
+### 2024-05-30
+
+**Wilson:**  
+Same status as yesterday, continuing with ongoing tasks.
+
+**Sam:**  
+Yesterday, I added functionality for switching weeks in the weekly view. Today, I don't have any new tasks planned. No obstacles so far.
+
+**Jungwoo:**  
+Same status as yesterday, focusing on the taskbar functionality.
+
+**Jordan:**  
+Nothing new to report today, maintaining focus on current tasks.
+
+**Andrew:**  
+No new updates today, continuing with existing tasks.
+
+**Daniil:**  
+Completed updating unit tests for the new taskbar functionality, ensuring all edge cases are covered.
+
+**Matthew:**  
+Finalized the integration of the task filtering feature, allowing users to sort tasks by date, priority, and category. Updated E2E tests to cover these new functionalities.
+
+**Hisham:**  
+Worked on improving the UI for the task editing modal, enhancing user experience with a more intuitive design. Updated the corresponding unit tests.
+
+**Neelkanth:**  
+Optimized the code for the task list rendering, improving performance and reducing load times. Ensured that unit tests reflect these changes.
+
+**Michelle:**  
+Completed the implementation of the calendar view updates, allowing users to better visualize their tasks over the month. Updated E2E tests to ensure the calendar functionality works seamlessly.
+
+**Jason:**  
+Developed additional E2E tests for the task creation and editing workflows, ensuring smooth user interactions throughout the app.
